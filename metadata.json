@@ -1,0 +1,6 @@
+{
+  "name": "SENTINEL",
+  "description": "Anti-theft Android security dashboard with failed-unlock intruder detection, Gmail OAuth alerts, anti-theft alarm, and Find My Device integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,367 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 6 0 R 8 0 R 10 0 R 12 0 R ] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 8178 >>
+stream
+0.050 0.080 0.140 rg 0.0 674.0 612.0 118.0 re f
+0.060 0.720 0.860 rg 0.0 670.0 612.0 4.0 re f
+BT /F2 22.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 44.0 750.0 Tm (SENTINEL ANTI-THEFT) Tj ET
+BT /F1 12.0 Tf 0.560 0.880 0.960 rg 1 0 0 1 44.0 729.0 Tm (Summary of Engineering Changes & Current App Capabilities) Tj ET
+0.100 0.150 0.240 rg 44.0 690.0 524.0 24.0 re f
+BT /F3 8.2 Tf 0.820 0.920 0.980 rg 1 0 0 1 54.0 699.0 Tm (Package: com.sentinel.antitheft   |   Android API 24-36   |   Room DB v3   |   Build & Tests: PASSING) Tj ET
+0.040 0.560 0.720 rg 44.0 641.0 4.0 15.5 re f
+BT /F2 11.8 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 645.0 Tm (01  Executive Overview) Tj ET
+0.840 0.880 0.920 RG 0.70 w 44.0 638.0 m 568.0 638.0 l S
+BT /F1 9.1 Tf 0.180 0.220 0.280 rg 1 0 0 1 44.0 626.0 Tm (SENTINEL is a local-first, privacy-respecting Android anti-theft security application built with) Tj ET
+BT /F1 9.1 Tf 0.180 0.220 0.280 rg 1 0 0 1 44.0 613.6 Tm (Kotlin, Jetpack Compose, Room, DataStore, Android Keystore, CameraX, Google Fused Location) Tj ET
+BT /F1 9.1 Tf 0.180 0.220 0.280 rg 1 0 0 1 44.0 601.2 Tm (Provider, WorkManager, and official Gmail OAuth 2.0 \(PKCE\). Over recent engineering iterations,) Tj ET
+BT /F1 9.1 Tf 0.180 0.220 0.280 rg 1 0 0 1 44.0 588.8 Tm (SENTINEL was upgraded from an initial prototype into a hardened Android-compliant anti-theft) Tj ET
+BT /F1 9.1 Tf 0.180 0.220 0.280 rg 1 0 0 1 44.0 576.4 Tm (tool featuring real GPS reporting, reliable lock-screen detection across API 24-36, background) Tj ET
+BT /F1 9.1 Tf 0.180 0.220 0.280 rg 1 0 0 1 44.0 564.0 Tm (persistence after Recent Apps dismissal, durable Room incident queuing, and a complete offline-) Tj ET
+BT /F1 9.1 Tf 0.180 0.220 0.280 rg 1 0 0 1 44.0 551.6 Tm (resilient Gmail alert pipeline.) Tj ET
+0.040 0.560 0.720 rg 44.0 528.2 4.0 15.5 re f
+BT /F2 11.8 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 532.2 Tm (02  What SENTINEL Can Do Now \(Feature Capability Matrix\)) Tj ET
+0.840 0.880 0.920 RG 0.70 w 44.0 525.2 m 568.0 525.2 l S
+0.070 0.120 0.200 rg 44.0 497.2 524.0 20.0 re f
+BT /F2 8.6 Tf 1.000 1.000 1.000 rg 1 0 0 1 50.0 503.2 Tm (Feature) Tj ET
+BT /F2 8.6 Tf 1.000 1.000 1.000 rg 1 0 0 1 198.0 503.2 Tm (Current Status) Tj ET
+BT /F2 8.6 Tf 1.000 1.000 1.000 rg 1 0 0 1 312.0 503.2 Tm (What It Does Today) Tj ET
+0.960 0.980 0.990 rg 44.0 469.2 524.0 28.0 re f
+0.880 0.910 0.940 RG 0.50 w 44.0 469.2 m 568.0 469.2 l S
+BT /F2 8.3 Tf 0.080 0.120 0.190 rg 1 0 0 1 50.0 485.2 Tm (App Security PIN) Tj ET
+BT /F2 8.1 Tf 0.040 0.480 0.300 rg 1 0 0 1 198.0 485.2 Tm (Working & Tested) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 486.7 Tm (PBKDF2-SHA256 hash + Android Keystore) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 476.2 Tm (AES-256-GCM; 5-try 30s lockout.) Tj ET
+1.000 1.000 1.000 rg 44.0 441.2 524.0 28.0 re f
+0.880 0.910 0.940 RG 0.50 w 44.0 441.2 m 568.0 441.2 l S
+BT /F2 8.3 Tf 0.080 0.120 0.190 rg 1 0 0 1 50.0 457.2 Tm (Lock-Screen Detection) Tj ET
+BT /F2 8.1 Tf 0.040 0.480 0.300 rg 1 0 0 1 198.0 457.2 Tm (Working & Tested) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 458.7 Tm (DeviceAdminReceiver \(watch-login\) API 24-36;) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 448.2 Tm (configurable 1-5 try threshold.) Tj ET
+0.960 0.980 0.990 rg 44.0 413.2 524.0 28.0 re f
+0.880 0.910 0.940 RG 0.50 w 44.0 413.2 m 568.0 413.2 l S
+BT /F2 8.3 Tf 0.080 0.120 0.190 rg 1 0 0 1 50.0 429.2 Tm (Background Protection) Tj ET
+BT /F2 8.1 Tf 0.040 0.480 0.300 rg 1 0 0 1 198.0 429.2 Tm (Working & Tested) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 430.7 Tm (specialUse Foreground Service \(START_STICKY\);) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 420.2 Tm (survives Recent Apps swipe.) Tj ET
+1.000 1.000 1.000 rg 44.0 385.2 524.0 28.0 re f
+0.880 0.910 0.940 RG 0.50 w 44.0 385.2 m 568.0 385.2 l S
+BT /F2 8.3 Tf 0.080 0.120 0.190 rg 1 0 0 1 50.0 401.2 Tm (Loud Anti-Theft Siren) Tj ET
+BT /F2 8.1 Tf 0.040 0.480 0.300 rg 1 0 0 1 198.0 401.2 Tm (Working & Tested) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 402.7 Tm (4 alarm tones, custom volume/vibration/strobe,) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 392.2 Tm (PIN disarm + fallback channel.) Tj ET
+0.960 0.980 0.990 rg 44.0 357.2 524.0 28.0 re f
+0.880 0.910 0.940 RG 0.50 w 44.0 357.2 m 568.0 357.2 l S
+BT /F2 8.3 Tf 0.080 0.120 0.190 rg 1 0 0 1 50.0 373.2 Tm (Front Camera Capture) Tj ET
+BT /F2 8.1 Tf 0.040 0.480 0.300 rg 1 0 0 1 198.0 373.2 Tm (Device-Verified) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 374.7 Tm (CameraX foreground capture via Full-Screen) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 364.2 Tm (AlarmLockActivity; local JPEG.) Tj ET
+1.000 1.000 1.000 rg 44.0 329.2 524.0 28.0 re f
+0.880 0.910 0.940 RG 0.50 w 44.0 329.2 m 568.0 329.2 l S
+BT /F2 8.3 Tf 0.080 0.120 0.190 rg 1 0 0 1 50.0 345.2 Tm (Real GPS Location) Tj ET
+BT /F2 8.1 Tf 0.040 0.480 0.300 rg 1 0 0 1 198.0 345.2 Tm (Device-Verified) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 346.7 Tm (Fused Location Provider live fix + cached) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 336.2 Tm (fallback + Google Maps link.) Tj ET
+0.960 0.980 0.990 rg 44.0 301.2 524.0 28.0 re f
+0.880 0.910 0.940 RG 0.50 w 44.0 301.2 m 568.0 301.2 l S
+BT /F2 8.3 Tf 0.080 0.120 0.190 rg 1 0 0 1 50.0 317.2 Tm (Gmail Security Alerts) Tj ET
+BT /F2 8.1 Tf 0.720 0.420 0.020 rg 1 0 0 1 198.0 317.2 Tm (Ready \(Needs ID\)) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 318.7 Tm (OAuth 2.0 PKCE + Gmail REST API + validated JPEG) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 308.2 Tm (+ WorkManager retry.) Tj ET
+1.000 1.000 1.000 rg 44.0 273.2 524.0 28.0 re f
+0.880 0.910 0.940 RG 0.50 w 44.0 273.2 m 568.0 273.2 l S
+BT /F2 8.3 Tf 0.080 0.120 0.190 rg 1 0 0 1 50.0 289.2 Tm (Durable Incident Queue) Tj ET
+BT /F2 8.1 Tf 0.040 0.480 0.300 rg 1 0 0 1 198.0 289.2 Tm (Working & Tested) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 290.7 Tm (Room pending_incidents \(v3\) survives) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 280.2 Tm (kill/offline/reboot; protects photos.) Tj ET
+0.960 0.980 0.990 rg 44.0 245.2 524.0 28.0 re f
+0.880 0.910 0.940 RG 0.50 w 44.0 245.2 m 568.0 245.2 l S
+BT /F2 8.3 Tf 0.080 0.120 0.190 rg 1 0 0 1 50.0 261.2 Tm (Activity Log & Export) Tj ET
+BT /F2 8.1 Tf 0.040 0.480 0.300 rg 1 0 0 1 198.0 261.2 Tm (Working & Tested) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 262.7 Tm (Filterable timeline, full photo viewer,) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 252.2 Tm (FileProvider share, auto-prune.) Tj ET
+1.000 1.000 1.000 rg 44.0 217.2 524.0 28.0 re f
+0.880 0.910 0.940 RG 0.50 w 44.0 217.2 m 568.0 217.2 l S
+BT /F2 8.3 Tf 0.080 0.120 0.190 rg 1 0 0 1 50.0 233.2 Tm (Find My Device Links) Tj ET
+BT /F2 8.1 Tf 0.040 0.480 0.300 rg 1 0 0 1 198.0 233.2 Tm (Working) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 234.7 Tm (Checks readiness & launches official Google Find) Tj ET
+BT /F1 8.0 Tf 0.200 0.240 0.300 rg 1 0 0 1 312.0 224.2 Tm (My Device app or web.) Tj ET
+0.930 0.980 0.990 rg 44.0 132.8 524.0 74.4 re f
+0.050 0.560 0.720 rg 44.0 132.8 3.5 74.4 re f
+0.050 0.560 0.720 RG 0.60 w 44.0 132.8 524.0 74.4 re S
+BT /F2 9.4 Tf 0.040 0.380 0.520 rg 1 0 0 1 55.0 192.7 Tm (Privacy-First & Zero-Server Guarantee) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 179.7 Tm (SENTINEL runs 100% on-device with no central backend. PIN hashes, OAuth tokens, and) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 168.1 Tm (recipient emails are encrypted with Android Keystore AES-256-GCM. Camera capture, GPS) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 156.5 Tm (reporting, and Gmail dispatch each require explicit owner consent toggles in Setup, and) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 144.9 Tm (Gmail passwords are never requested or stored.) Tj ET
+0.840 0.880 0.920 RG 0.60 w 44.0 38.0 m 568.0 38.0 l S
+BT /F1 8.0 Tf 0.450 0.500 0.570 rg 1 0 0 1 44.0 25.0 Tm (SENTINEL Anti-Theft \(com.sentinel.antitheft\)  |  Engineering Changes & Capabilities Report) Tj ET
+BT /F2 8.0 Tf 0.300 0.360 0.440 rg 1 0 0 1 520.0 25.0 Tm (Page 1 of 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 8493 >>
+stream
+0.040 0.560 0.720 rg 44.0 737.0 4.0 15.5 re f
+BT /F2 11.8 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 741.0 Tm (03  Detailed Engineering Changes Implemented) Tj ET
+0.840 0.880 0.920 RG 0.70 w 44.0 734.0 m 568.0 734.0 l S
+BT /F2 9.6 Tf 0.040 0.440 0.580 rg 1 0 0 1 44.0 720.0 Tm (A. Unique Application ID, Real GPS Location & Camera Hardening) Tj ET
+0.040 0.560 0.720 rg 48.0 709.7 3.0 3.0 re f
+BT 1 0 0 1 56.0 707.5 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Unique Package Migration: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Migrated applicationId and namespace from com.example to) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 696.5 Tm (com.sentinel.antitheft across Gradle, Manifest, Kotlin packages, FileProvider, and OAuth redirect) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 685.5 Tm (\(com.sentinel.antitheft:/oauth2redirect\).) Tj ET
+0.040 0.560 0.720 rg 48.0 674.9 3.0 3.0 re f
+BT 1 0 0 1 56.0 672.7 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Real Fused GPS Location: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Built IncidentLocationProvider via FusedLocationProviderClient: live) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 661.7 Tm (high-accuracy fix in foreground, cached last-known fallback in background, clickable Google Maps) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 650.7 Tm (link, and explicit unavailability reporting.) Tj ET
+0.040 0.560 0.720 rg 48.0 640.1 3.0 3.0 re f
+BT 1 0 0 1 56.0 637.9 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Android-Compliant CameraX: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Hardened FrontCameraCaptureManager to verify CAMERA permission, front) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 626.9 Tm (hardware, and active Lifecycle.State.STARTED with an 8s timeout and graceful failure logging.) Tj ET
+BT /F2 9.6 Tf 0.040 0.440 0.580 rg 1 0 0 1 44.0 612.1 Tm (B. Lock-Screen Detection Fixes & Fallback Alert Pipeline) Tj ET
+0.040 0.560 0.720 rg 48.0 601.8 3.0 3.0 re f
+BT 1 0 0 1 56.0 599.6 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (API 24-36 Callback Fix: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Fixed SentinelDeviceAdminReceiver by overriding both 3-arg \(API 26+) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 588.6 Tm (UserHandle\) and 2-arg onPasswordFailed/onPasswordSucceeded without calling super on 3-arg,) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 577.6 Tm (avoiding duplicate counting plus missing EXTRA_USER handling.) Tj ET
+0.040 0.560 0.720 rg 48.0 567.0 3.0 3.0 re f
+BT 1 0 0 1 56.0 564.8 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Immediate Logging & Diagnostics: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Logs WRONG_PASSWORD to Room immediately before any GPS IPC, wraps) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 553.8 Tm (every stage in exception handlers, and outputs STAGE 0 through STAGE 9 Logcat telemetry.) Tj ET
+0.040 0.560 0.720 rg 48.0 543.2 3.0 3.0 re f
+BT 1 0 0 1 56.0 541.0 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Audible Fallback & BAL Resilience: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Added audible fallback channel) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 530.0 Tm (\(sentinel_alarm_fallback_channel_v2\) when background FGS start is blocked; stopped assuming) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 519.0 Tm (startActivity succeeds so WorkManager email is never skipped.) Tj ET
+0.040 0.560 0.720 rg 48.0 508.4 3.0 3.0 re f
+BT 1 0 0 1 56.0 506.2 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Setup Prerequisites & Live Refresh: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Added Notifications, Unrestricted Battery, and Android 14+) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 495.2 Tm (Full-Screen Intent rows to SetupScreen with ON_RESUME refresh and watch-login policy diagnostic) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 484.2 Tm (readout.) Tj ET
+BT /F2 9.6 Tf 0.040 0.440 0.580 rg 1 0 0 1 44.0 469.4 Tm (C. Background Reliability \(Surviving Recent Apps Removal\)) Tj ET
+0.040 0.560 0.720 rg 48.0 459.1 3.0 3.0 re f
+BT 1 0 0 1 56.0 456.9 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Persistent Foreground Service: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Created SentinelProtectionService \(foregroundServiceType=specialUse) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 445.9 Tm (+ PROPERTY_SPECIAL_USE_FGS_SUBTYPE\) with a silent low-priority notification \(START_STICKY\) that) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 434.9 Tm (survives swiping from Recent Apps.) Tj ET
+0.040 0.560 0.720 rg 48.0 424.3 3.0 3.0 re f
+BT 1 0 0 1 56.0 422.1 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Durable Room Queue \(DB v3\): ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Added PendingIncidentEntity, PendingIncidentDao, and MIGRATION_2_3 to) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 411.1 Tm (persist incident coordinates, photo path, alarm state, processingState, and emailStatus) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 400.1 Tm (independent of open Activities.) Tj ET
+0.040 0.560 0.720 rg 48.0 389.5 3.0 3.0 re f
+BT 1 0 0 1 56.0 387.3 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Boot & App-Update Recovery: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Created SentinelBootReceiver \(BOOT_COMPLETED, MY_PACKAGE_REPLACED\) and) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 376.3 Tm (SentinelApplication startup recovery to resume unfinished Room email jobs and restart) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 365.3 Tm (SentinelProtectionService.) Tj ET
+0.040 0.560 0.720 rg 48.0 354.7 3.0 3.0 re f
+BT 1 0 0 1 56.0 352.5 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Protected Evidence Photos: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Updated deleteEvent, clearAllEvents, and pruneExpiredPhotos in) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 341.5 Tm (SecurityRepository so JPEGs referenced by pending email alerts are never deleted before delivery.) Tj ET
+0.040 0.560 0.720 rg 48.0 330.9 3.0 3.0 re f
+BT 1 0 0 1 56.0 328.7 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Alarm Service Hardening: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Added onTaskRemoved handling and safe stopAlarm teardown in) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 317.7 Tm (SentinelAlarmService that also cancels any active audible fallback notification on PIN disarm.) Tj ET
+BT /F2 9.6 Tf 0.040 0.440 0.580 rg 1 0 0 1 44.0 302.9 Tm (D. Complete Gmail OAuth 2.0 & Reliable Delivery Pipeline) Tj ET
+0.040 0.560 0.720 rg 48.0 292.6 3.0 3.0 re f
+BT 1 0 0 1 56.0 290.4 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (RFC 8252 OAuth 2.0 PKCE: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Hardened GmailOAuthManager with S256 PKCE, CSRF state validation,) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 279.4 Tm (Keystore-encrypted refresh tokens, retryable vs. permanent OAuthTokenException errors, and remote) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 268.4 Tm (token revocation.) Tj ET
+0.040 0.560 0.720 rg 48.0 257.8 3.0 3.0 re f
+BT 1 0 0 1 56.0 255.6 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Validated MIME Alerts: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Upgraded GmailApiClient with IncidentEmailPayload, structured subject/body) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 244.6 Tm (\(device info, GPS, Maps link, alarm/processing status\), and strict JPEG header/bounds validation.) Tj ET
+0.040 0.560 0.720 rg 48.0 234.0 3.0 3.0 re f
+BT 1 0 0 1 56.0 231.8 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Offline Retry & Deduplication: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Rebuilt IntruderEmailWorker around Room incidentId with) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 220.8 Tm (NetworkType.CONNECTED, exponential backoff \(6 retries\), unique work names, in-process Mutex, Room) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 209.8 Tm (SENT guard, and live consent checks.) Tj ET
+0.040 0.560 0.720 rg 48.0 199.2 3.0 3.0 re f
+BT 1 0 0 1 56.0 197.0 Tm /F2 8.4 Tf 0.070 0.110 0.180 rg (Gmail Controls & Queue Visibility: ) Tj /F1 8.4 Tf 0.200 0.240 0.300 rg (Added recipient email format validation, delivery) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 186.0 Tm (status/timestamp display, live pending queue badges, Send Test Email, and manual Retry Queued) Tj ET
+BT /F1 8.4 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 175.0 Tm (Emails controls.) Tj ET
+0.840 0.880 0.920 RG 0.60 w 44.0 38.0 m 568.0 38.0 l S
+BT /F1 8.0 Tf 0.450 0.500 0.570 rg 1 0 0 1 44.0 25.0 Tm (SENTINEL Anti-Theft \(com.sentinel.antitheft\)  |  Engineering Changes & Capabilities Report) Tj ET
+BT /F2 8.0 Tf 0.300 0.360 0.440 rg 1 0 0 1 520.0 25.0 Tm (Page 2 of 4) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 7586 >>
+stream
+0.040 0.560 0.720 rg 44.0 735.0 4.0 15.5 re f
+BT /F2 11.8 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 739.0 Tm (04  End-to-End Incident Workflow \(How Everything Works Together\)) Tj ET
+0.840 0.880 0.920 RG 0.70 w 44.0 732.0 m 568.0 732.0 l S
+0.960 0.980 0.990 rg 44.0 694.0 524.0 30.0 re f
+0.040 0.560 0.720 rg 44.0 694.0 3.0 30.0 re f
+BT /F2 9.0 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 712.0 Tm (1. Wrong Lock-Screen Unlock) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 700.5 Tm (User enters wrong device PIN, pattern, or password. Android DevicePolicyManager broadcasts) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 690.3 Tm (ACTION_PASSWORD_FAILED to SentinelDeviceAdminReceiver.) Tj ET
+0.960 0.980 0.990 rg 44.0 659.0 524.0 30.0 re f
+0.040 0.560 0.720 rg 44.0 659.0 3.0 30.0 re f
+BT /F2 9.0 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 677.0 Tm (2. Immediate Room Logging) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 665.5 Tm (Receiver increments failed streak, logs WRONG_PASSWORD immediately, and \(once threshold is) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 655.3 Tm (reached\) inserts a durable PendingIncidentEntity into Room.) Tj ET
+0.960 0.980 0.990 rg 44.0 624.0 524.0 30.0 re f
+0.040 0.560 0.720 rg 44.0 624.0 3.0 30.0 re f
+BT /F2 9.0 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 642.0 Tm (3. Alarm & Lock-Screen Elevation) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 630.5 Tm (Starts SentinelAlarmService \(mediaPlayback FGS\) or posts the audible fallback alarm) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 620.3 Tm (notification, and attempts full-screen AlarmLockActivity launch.) Tj ET
+0.960 0.980 0.990 rg 44.0 589.0 524.0 30.0 re f
+0.040 0.560 0.720 rg 44.0 589.0 3.0 30.0 re f
+BT /F2 9.0 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 607.0 Tm (4. Background Email Pre-Queue) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 595.5 Tm (If Gmail OAuth & email consent are enabled, WorkManager schedules a unique email job \(15s) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 585.3 Tm (grace window when camera is enabled, 4s otherwise\).) Tj ET
+0.960 0.980 0.990 rg 44.0 554.0 524.0 30.0 re f
+0.040 0.560 0.720 rg 44.0 554.0 3.0 30.0 re f
+BT /F2 9.0 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 572.0 Tm (5. Cached GPS Enrichment) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 560.5 Tm (Receiver fetches cached last-known location via Fused Location Provider and updates both the) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 550.3 Tm (Activity Log and the Room PendingIncidentEntity.) Tj ET
+0.960 0.980 0.990 rg 44.0 519.0 524.0 30.0 re f
+0.040 0.560 0.720 rg 44.0 519.0 3.0 30.0 re f
+BT /F2 9.0 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 537.0 Tm (6. Foreground Photo & Live GPS) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 525.5 Tm (When AlarmLockActivity opens in foreground, CameraX captures a front JPEG and fetches a live) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 515.3 Tm (GPS fix, updating the same Room record and replacing the delayed job immediately.) Tj ET
+0.960 0.980 0.990 rg 44.0 484.0 524.0 30.0 re f
+0.040 0.560 0.720 rg 44.0 484.0 3.0 30.0 re f
+BT /F2 9.0 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 502.0 Tm (7. Reliable Gmail Dispatch) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 490.5 Tm (IntruderEmailWorker waits for internet \(NetworkType.CONNECTED\), refreshes the OAuth token if) Tj ET
+BT /F1 8.2 Tf 0.220 0.260 0.320 rg 1 0 0 1 54.0 480.3 Tm (needed, validates the JPEG, sends one email via Gmail API, and marks the incident SENT.) Tj ET
+0.040 0.560 0.720 rg 44.0 452.0 4.0 15.5 re f
+BT /F2 11.8 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 456.0 Tm (05  How to Activate Live Gmail Alerts \(Quick Setup Checklist\)) Tj ET
+0.840 0.880 0.920 RG 0.70 w 44.0 449.0 m 568.0 449.0 l S
+0.040 0.560 0.720 rg 48.0 439.2 3.0 3.0 re f
+BT 1 0 0 1 56.0 437.0 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (Step 1 - Google Cloud Console: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Enable the Gmail API in your Google Cloud project and create an) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 425.5 Tm (OAuth 2.0 Client ID of type Android with custom URI scheme enabled, Package Name:) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 414.0 Tm (com.sentinel.antitheft, Redirect URI: com.sentinel.antitheft:/oauth2redirect.) Tj ET
+0.040 0.560 0.720 rg 48.0 402.9 3.0 3.0 re f
+BT 1 0 0 1 56.0 400.7 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (Step 2 - Configure AI Studio Secret: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Add your Android OAuth Client ID to GMAIL_OAUTH_CLIENT_ID) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 389.2 Tm (in the AI Studio Secrets panel \(matching .env.example\) and rebuild the APK.) Tj ET
+0.040 0.560 0.720 rg 48.0 378.1 3.0 3.0 re f
+BT 1 0 0 1 56.0 375.9 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (Step 3 - Grant On-Device Permissions: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Open SENTINEL Setup and enable Device Admin \(watch-) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 364.4 Tm (login\), Notifications, Unrestricted Battery, Full-Screen Alarm Notification \(Android 14+\),) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 352.9 Tm (Camera, and GPS Location.) Tj ET
+0.040 0.560 0.720 rg 48.0 341.8 3.0 3.0 re f
+BT 1 0 0 1 56.0 339.6 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (Step 4 - Authorize & Test: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Enable the Camera, Location, and Email consent toggles, tap Connect) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 328.1 Tm (Gmail, verify your alert recipient address, and tap Send Test Email to confirm inbox delivery.) Tj ET
+0.040 0.560 0.720 rg 44.0 297.8 4.0 15.5 re f
+BT /F2 11.8 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 301.8 Tm (06  Local Storage & Security Architecture) Tj ET
+0.840 0.880 0.920 RG 0.70 w 44.0 294.8 m 568.0 294.8 l S
+0.040 0.560 0.720 rg 48.0 285.0 3.0 3.0 re f
+BT 1 0 0 1 56.0 282.8 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (Encrypted Secrets Store: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Security PIN PBKDF2 hash/salt, OAuth access/refresh tokens, PKCE) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 271.3 Tm (verifier/state, and recipient email are AES-256-GCM encrypted using Android Keystore keys) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 259.8 Tm (inside DataStore \(sentinel_secure_prefs\).) Tj ET
+0.040 0.560 0.720 rg 48.0 248.7 3.0 3.0 re f
+BT 1 0 0 1 56.0 246.5 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (App-Private SQLite & Photos: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Security logs \(security_events\) and durable email queue) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 235.0 Tm (\(pending_incidents\) live in app-private Room DB sentinel_security.db \(v3\); intruder JPEGs live) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 223.5 Tm (in internal files/intruders/ with android:allowBackup=false.) Tj ET
+0.040 0.560 0.720 rg 48.0 212.4 3.0 3.0 re f
+BT 1 0 0 1 56.0 210.2 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (Direct HTTPS Transport: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (No third-party server or cloud database is used. Emails travel) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 198.7 Tm (directly from your Android device to https://gmail.googleapis.com using OAuth 2.0 Bearer) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 187.2 Tm (tokens.) Tj ET
+0.840 0.880 0.920 RG 0.60 w 44.0 38.0 m 568.0 38.0 l S
+BT /F1 8.0 Tf 0.450 0.500 0.570 rg 1 0 0 1 44.0 25.0 Tm (SENTINEL Anti-Theft \(com.sentinel.antitheft\)  |  Engineering Changes & Capabilities Report) Tj ET
+BT /F2 8.0 Tf 0.300 0.360 0.440 rg 1 0 0 1 520.0 25.0 Tm (Page 3 of 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 7176 >>
+stream
+0.040 0.560 0.720 rg 44.0 735.0 4.0 15.5 re f
+BT /F2 11.8 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 739.0 Tm (07  Android OS & OEM Security Boundaries \(Honest Limitations\)) Tj ET
+0.840 0.880 0.920 RG 0.70 w 44.0 732.0 m 568.0 732.0 l S
+0.990 0.960 0.920 rg 44.0 580.0 524.0 144.0 re f
+0.820 0.480 0.040 rg 44.0 580.0 3.5 144.0 re f
+0.820 0.480 0.040 RG 0.60 w 44.0 580.0 524.0 144.0 re S
+BT /F2 9.4 Tf 0.640 0.340 0.020 rg 1 0 0 1 55.0 709.5 Tm (Recent Apps Removal  vs.  Force Stop  vs.  OEM Battery Killers) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 696.5 Tm (1. Swiping from Recent Apps \(onTaskRemoved\): Survivable. SentinelProtectionService) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 684.9 Tm (\(START_STICKY\) and WorkManager remain active on stock Android so lock-screen alerts and) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 673.3 Tm (offline email retries continue.) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 661.7 Tm (2. Force Stop \(Settings -> App Info -> Force Stop\): Hard OS Block. Android moves the app to) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 650.1 Tm (STOPPED state and suppresses all broadcasts \(ACTION_PASSWORD_FAILED, BOOT_COMPLETED\) and) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 638.5 Tm (WorkManager jobs until you manually open SENTINEL again. No compliant Android app can bypass) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 626.9 Tm (Force Stop.) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 615.3 Tm (3. OEM Battery Managers \(Samsung, Xiaomi/MIUI/HyperOS, Oppo, Vivo, OnePlus\): Aggressive) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 603.7 Tm (vendor task killers can terminate foreground services unless SENTINEL is set to Unrestricted) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 592.1 Tm (Battery \(and Autostart / Lock in Recents where provided by the OEM\).) Tj ET
+0.040 0.560 0.720 rg 48.0 571.2 3.0 3.0 re f
+BT 1 0 0 1 56.0 569.0 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (No Covert Background Camera: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Android 9-16 prohibits silent background camera access. SENTINEL) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 557.5 Tm (captures intruder photos strictly when AlarmLockActivity surfaces in the foreground via Full-) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 546.0 Tm (Screen Intent; otherwise it sends the email without a photo and explains why.) Tj ET
+0.040 0.560 0.720 rg 48.0 534.9 3.0 3.0 re f
+BT 1 0 0 1 56.0 532.7 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (Background GPS Restrictions: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Live high-accuracy GPS runs only in foreground windows; when) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 521.2 Tm (backgrounded, SENTINEL uses the last known cached Fused Location fix \(with its original) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 509.7 Tm (timestamp\) or reports unavailability.) Tj ET
+0.040 0.560 0.720 rg 48.0 498.6 3.0 3.0 re f
+BT 1 0 0 1 56.0 496.4 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (Biometric Failures Not Broadcast: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Android watch-login Device Admin policy reports only) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 484.9 Tm (submitted PIN \(4+ digits\), pattern \(4+ dots\), or password failures. Fingerprint and face) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 473.4 Tm (recognition failures are not broadcast to third-party apps.) Tj ET
+0.040 0.560 0.720 rg 48.0 462.3 3.0 3.0 re f
+BT 1 0 0 1 56.0 460.1 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (Direct Boot After Reboot: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Android keeps Credential-Encrypted storage \(Room, DataStore,) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 448.6 Tm (Keystore\) locked until the first unlock after a reboot; BOOT_COMPLETED recovery runs) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 437.1 Tm (immediately after that first unlock.) Tj ET
+0.040 0.560 0.720 rg 44.0 408.8 4.0 15.5 re f
+BT /F2 11.8 Tf 0.060 0.110 0.190 rg 1 0 0 1 54.0 412.8 Tm (08  Build Verification & On-Device Test Checklist) Tj ET
+0.840 0.880 0.920 RG 0.70 w 44.0 405.8 m 568.0 405.8 l S
+0.930 0.990 0.950 rg 44.0 300.2 524.0 97.6 re f
+0.060 0.560 0.340 rg 44.0 300.2 3.5 97.6 re f
+0.060 0.560 0.340 RG 0.60 w 44.0 300.2 524.0 97.6 re S
+BT /F2 9.4 Tf 0.040 0.420 0.240 rg 1 0 0 1 55.0 383.3 Tm (Automated Build & JVM/Robolectric Verification: PASSED) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 370.3 Tm (- compile_applet \(Debug APK compilation\): PASSED with 0 errors.) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 358.7 Tm (- gradle :app:testDebugUnitTest: BUILD SUCCESSFUL. Verified notification channels) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 347.1 Tm (\(Protection, Silent Alarm FGS, Audible Fallback\), Room PendingIncidentDao lifecycle &) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 335.5 Tm (pending photo protection, GmailApiClient structured body & JPEG validation) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 323.9 Tm (\(missing/corrupted/valid\), IntruderEmailWorker unique-work replacement, and) Tj ET
+BT /F1 8.6 Tf 0.180 0.220 0.280 rg 1 0 0 1 55.0 312.3 Tm (SentinelDeviceAdminReceiver API 24 & API 36 single-count logging.) Tj ET
+BT /F2 9.6 Tf 0.060 0.110 0.190 rg 1 0 0 1 44.0 287.2 Tm (Recommended Real-Device Verification Steps) Tj ET
+0.040 0.560 0.720 rg 48.0 276.9 3.0 3.0 re f
+BT 1 0 0 1 56.0 274.7 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (1. Recent Apps Swipe Test: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Confirm the silent 'SENTINEL Protection Active' notification is) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 263.2 Tm (visible, set Battery to Unrestricted, swipe SENTINEL from Recent Apps, lock the phone, and) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 251.7 Tm (enter an incorrect lock-screen PIN/pattern.) Tj ET
+0.040 0.560 0.720 rg 48.0 240.6 3.0 3.0 re f
+BT 1 0 0 1 56.0 238.4 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (2. Offline Queue & Reboot Test: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (Turn on Airplane Mode, trigger a failed unlock, reboot and) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 226.9 Tm (unlock once, then re-enable Wi-Fi/Data and confirm the queued alert delivers once without) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 215.4 Tm (duplicates.) Tj ET
+0.040 0.560 0.720 rg 48.0 204.3 3.0 3.0 re f
+BT 1 0 0 1 56.0 202.1 Tm /F2 8.7 Tf 0.070 0.110 0.180 rg (3. Live Gmail OAuth Test: ) Tj /F1 8.7 Tf 0.200 0.240 0.300 rg (After adding GMAIL_OAUTH_CLIENT_ID in AI Studio Secrets and) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 190.6 Tm (rebuilding, connect Gmail in Setup, run Send Test Email, and verify a real lock-screen) Tj ET
+BT /F1 8.7 Tf 0.200 0.240 0.300 rg 1 0 0 1 56.0 179.1 Tm (incident email arrives with GPS link and authorized photo.) Tj ET
+0.840 0.880 0.920 RG 0.60 w 44.0 38.0 m 568.0 38.0 l S
+BT /F1 8.0 Tf 0.450 0.500 0.570 rg 1 0 0 1 44.0 25.0 Tm (SENTINEL Anti-Theft \(com.sentinel.antitheft\)  |  Engineering Changes & Capabilities Report) Tj ET
+BT /F2 8.0 Tf 0.300 0.360 0.440 rg 1 0 0 1 520.0 25.0 Tm (Page 4 of 4) Tj ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000137 00000 n 
+0000000207 00000 n 
+0000000282 00000 n 
+0000000350 00000 n 
+0000000496 00000 n 
+0000008725 00000 n 
+0000008871 00000 n 
+0000017415 00000 n 
+0000017563 00000 n 
+0000025201 00000 n 
+0000025349 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+32577
+%%EOF

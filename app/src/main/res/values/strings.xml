@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SENTINEL</string>
+    <string name="device_admin_label">SENTINEL Anti-Theft Shield</string>
+    <string name="device_admin_description">Allows SENTINEL to monitor failed lock-screen password attempts to trigger the anti-theft alarm and authorized intruder alerts.</string>
+    <string name="alarm_channel_name">Anti-Theft Alarm</string>
+    <string name="alarm_channel_description">Ongoing foreground service status notification while active siren plays.</string>
+    <string name="alarm_fallback_channel_name">Anti-Theft Fallback Alarm</string>
+    <string name="alarm_fallback_channel_description">Audible emergency alarm notification used when Android restricts background foreground service playback.</string>
+    <string name="security_channel_name">Security Alerts</string>
+    <string name="security_channel_description">Notifications for intruder capture and Gmail alert dispatch status.</string>
+    <string name="protection_channel_name">Background Anti-Theft Protection</string>
+    <string name="protection_channel_description">Low-priority ongoing status notification keeping SENTINEL active after leaving Recent Apps.</string>
+    <string name="protection_notification_title">SENTINEL Protection Active</string>
+    <string name="protection_notification_text">Monitoring lock-screen security events in background. Tap to open dashboard.</string>
+</resources>
